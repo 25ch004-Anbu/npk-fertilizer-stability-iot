@@ -1,0 +1,11 @@
+{
+  "project_id": "I-04",
+  "data_origin": "simulated_iot_telemetry",
+  "day28": {
+    "day": 28.0,
+    "CRI": 0.8046666666666668,
+    "alert": "CRITICAL",
+    "pump_safety_trip": false
+  },
+  "first_warn_day": 13.0
+}
